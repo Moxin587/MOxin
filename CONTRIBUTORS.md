@@ -6,7 +6,7 @@
 | dzy  | 23009201325 | [UMA327](https://github.com/UMA327)           |
 | wyx  | 23009200137 | [yxwang1215](https://github.com/yxwang1215)   |
 | zbh  | 23009200140 | [zbhzbhzbh11](https://github.com/zbhzbhzbh11) |
-| wyj  | 23009200430 |                                               |
-| shx  | 23009200453 |                                               |
-| wyj  | 23009200704 | [LQment](https://github.com/LQment)           |
+| wyj  | 23009200430 | [L1ngerS](https://github.com/L1ngerS)         |
+| shx  | 23009200453 | [Moxin587](https://github.com/Moxin587)       |
+| wjy  | 23009200704 | [LQment](https://github.com/LQment)           |
 | qjy  | 23009201433 | [1012535414](https://github.com/1012535414)   |
